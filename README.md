@@ -32,6 +32,7 @@ instructions](https://tenbaht.github.io/sduino/usage/manual-install/).
 Start the Arduino-IDE. In *File->Preferences*, *Settings* tab, enter
 
 > https://raw.githubusercontent.com/tenbaht/sduino/master/package_sduino_stm8_index.json
+> https://github.com/Ewing-Wu/stm8/blob/development/package_sduino_stm8_index.json
 
 as an *Additional Boards Manager URL*.
 
